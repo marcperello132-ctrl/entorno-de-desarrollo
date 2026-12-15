@@ -1,0 +1,2 @@
+ Esto es el Archivo2
+Nueva linea para Archivo2
