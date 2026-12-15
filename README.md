@@ -1,1 +1,4 @@
 # entorno-de-desarrollo
+git switch main
+git merge work
+git push origin main
